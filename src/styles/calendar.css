@@ -1,0 +1,43 @@
+
+.fc {
+  background: white;
+  border: none;
+  font-family: sans-serif;
+}
+
+
+.fc-toolbar-title {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: #78797a;
+}
+
+.fc-button {
+  background: #f5f5f5 !important;
+  border: none !important;
+  color: #333 !important;
+  font-size: 0.85rem;
+  padding: 4px 10px;
+}
+
+.fc-button-active {
+  background: #007bff !important;
+  color: white !important;
+}
+
+.fc-daygrid-day-number {
+  color: #5aa5ff; 
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+
+.fc-theme-standard td,
+.fc-theme-standard th {
+  border: 1px solid #eee;
+}
+
+
+.selected-day {
+  background-color: #fff5d6 !important; 
+}
